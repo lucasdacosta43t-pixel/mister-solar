@@ -1,0 +1,8 @@
+MISTER SOLAR PRIME — SITE
+
+1. Extraia o ZIP.
+2. Envie index.html e a pasta assets para public_html na hospedagem.
+3. Mantenha a pasta assets junto do index.html.
+
+Inclui logo enviada, layout responsivo, animações, botões de WhatsApp para (75) 99923-8060 e Instagram @mistersolarprime.
+As imagens de fundo são carregadas online e precisam de internet. Nenhum vídeo foi incluído porque não foram enviados vídeos desta empresa.
